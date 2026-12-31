@@ -27,6 +27,7 @@ compose python-pydantic-ai        $SW/CLAUDE.md $SW/language/python-base.md $SW/
 compose rust-base                 $SW/CLAUDE.md $SW/language/rust-base.md
 compose rust-embassy              $SW/CLAUDE.md $SW/language/rust-base.md $SW/project-types/rust-embassy.md
 compose typescript-base           $SW/CLAUDE.md $SW/language/typescript-base.md
+compose typescript-ecommerce-medusa $SW/CLAUDE.md $SW/language/typescript-base.md $SW/project-types/typescript-ecommerce-medusa.md
 compose typescript-nestjs-typeorm $SW/CLAUDE.md $SW/language/typescript-base.md $SW/project-types/typescript-nestjs-typeorm.md
 compose typescript-react-web      $SW/CLAUDE.md $SW/language/typescript-base.md $SW/project-types/typescript-react.md
 compose typescript-react-mobile   $SW/CLAUDE.md $SW/language/typescript-base.md $SW/project-types/typescript-react.md
